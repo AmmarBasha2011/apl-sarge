@@ -1,0 +1,20 @@
+{
+  "name": "sarge",
+  "package": "sarge",
+  "version": "1.0.0",
+  "title": "مكتبة sarge — مكتبة sarge للغة APL للغة APL",
+  "description": "مكتبة sarge للغة APL. كلمات عربية للغة APL تلف حزمة sarge.",
+  "entry": "sarge_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sarge"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sarge"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sarge"
+}
